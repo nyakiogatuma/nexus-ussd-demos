@@ -1,1 +1,3 @@
-# Nexus USSD Demos\n\nInteractive USSD flow demos and presentations.\n\nVisit: https://nyakiogatuma.github.io/nexus-ussd-demos/
+# nexus-ussd-demos
+
+Demos have migrated to [nexus-icp.nexus/demos](https://nexus-icp.nexus/demos/).
